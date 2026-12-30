@@ -110,6 +110,18 @@ If you use this code, please cite:
 
 Please also credit the owners of datasets.
 
+## License
+The code in this repository is released under the [Apache License 2.0](LICENSE), except for the following third-party material, which is not covered by it:
+
+- `pos_embed.py`: adapted from [MAE](https://github.com/facebookresearch/mae),
+  Copyright (c) Meta Platforms, Inc. and affiliates, licensed under
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (non-commercial).
+  Modified to add 1D position embeddings.
+- `param_groups_lrd` and `get_layer_id_for_vit` in `utils.py`: adapted from MAE,
+  same license. Modified to support WavesFM's modality-specific layers.
+- `lora.py`: adapted from [timm-vit-lora](https://github.com/mnikitin/timm-vit-lora),
+  which does not specify a license. Rights remain with the original author.
+
 ## Credits
 Some code is adapted from:
 - MAE: https://github.com/facebookresearch/mae
