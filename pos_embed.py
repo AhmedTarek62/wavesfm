@@ -4,8 +4,9 @@
 # Copyright (c) Meta Platforms, Inc. and affiliates.
 # All rights reserved.
 
-# This source code is licensed under the license found in the
-# LICENSE file in the root directory of this source tree.
+# Adapted from MAE (https://github.com/facebookresearch/mae), licensed under
+# CC BY-NC 4.0: https://creativecommons.org/licenses/by-nc/4.0/
+# Modified to add 1D position embeddings. Not covered by this repo's LICENSE.
 # --------------------------------------------------------
 # 2D sine-cosine position embedding
 # References:
